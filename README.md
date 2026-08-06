@@ -1,5 +1,7 @@
 # 生活工作台 · Life Workbench
 
+<p align="center"><img src="preview.png" alt="生活工作台预览" width="720"></p>
+
 一个**单文件、零依赖、离线可用**的集成式生活工作台。所有 CSS / JavaScript / 图标 / 资源全部内联在一个 `index.html` 里，手机和电脑端均可直接使用。
 
 ## 功能模块
